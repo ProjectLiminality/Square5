@@ -1,4 +1,9 @@
 {
-  "nodes": [],
-  "edges": []
+	"nodes":[
+		{"id":"40413afe97140783","x":-135,"y":-41,"width":250,"height":60,"type":"text","text":"I have an idea!"},
+		{"id":"ca1866d36d4362fd","x":-135,"y":100,"width":250,"height":60,"type":"text","text":"what if pigs could fly?"}
+	],
+	"edges":[
+		{"id":"9d1bbda82ce831cd","fromNode":"40413afe97140783","fromSide":"bottom","toNode":"ca1866d36d4362fd","toSide":"top"}
+	]
 }
